@@ -27,7 +27,7 @@ import starbucks from "./company/starbucks.png";
 import tesla from "./company/tesla.png";
 import tcs from "./company/tcs.png";
 import intelligence from "./company/intelligence.png";
-import intelligence2 from "./intelligence2.jpg";
+import intelligence2 from "./intelligence2.JPG";
 import sun from "./company/sun.png";
 import snowbotix from "./company/snowbotix.png";
 
