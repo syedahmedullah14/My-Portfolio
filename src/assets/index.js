@@ -29,6 +29,7 @@ import tcs from "./company/tcs.png";
 import intelligence from "./company/intelligence.png";
 import intelligence2 from "./intelligence2.jpg";
 import sun from "./company/sun.png";
+import snowbotix from "./company/snowbotix.png";
 
 import carrent from "./carrent.png";
 import jobit from "./jobit.png";
@@ -68,6 +69,7 @@ export {
   tcs,
   intelligence,
   sun,
+  snowbotix,
   payment,
   intelligence2,
   rental
