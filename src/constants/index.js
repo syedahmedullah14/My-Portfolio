@@ -26,6 +26,7 @@ import {
   tcs,
   intelligence,
   sun,
+  snowbotix,
   payment,
   intelligence2,
   rental
@@ -48,19 +49,19 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Web Developer",
+    title: "Software Architect",
     icon: web,
   },
   {
-    title: "React Native Developer",
+    title: "Full Stack Developer",
     icon: mobile,
   },
   {
-    title: "Backend Developer",
+    title: "Cloud & DevOps Engineer",
     icon: backend,
   },
   {
-    title: "Content Creator",
+    title: "Edge & Robotics Software",
     icon: creator,
   },
 ];
@@ -122,18 +123,32 @@ const technologies = [
 
 const experiences = [
   {
-    title: "Software Developer",
+    title: "Software Architect & Sole Developer",
+    company_name: "Snowbotix",
+    icon: snowbotix,
+    iconBg: "#E6DEDD",
+    date: "July 2025 - Present",
+    points: [
+      "Sole architect, developer and operator of FleetX, an enterprise multi-tenant SaaS for autonomous robot fleets, covering UI/UX, backend, edge robotics, cloud infrastructure and security.",
+      "Built a TypeScript monorepo (React + Vite, Express + Prisma, PostgreSQL + TimescaleDB) with 46+ API routers and 270+ domain services for missions, tasks, assets, contracts and Proof-of-Service.",
+      "Designed permission-based RBAC with company-scoped tenancy and a privilege-escalation ceiling; an automated tenant-isolation audit ran 934 cross-tenant requests with 0 leaks.",
+      "Built a no-code automation rule builder for notifications and a GIS mission-mapping editor that generates zone layouts and coverage plans for snow-clearing robots.",
+      "Designed the MQTT/EMQX edge messaging layer and on-robot software on Raspberry Pi (telemetry) and NVIDIA Jetson (WebRTC video via GStreamer + Janus).",
+      "Run dev, UAT and production on Oracle Cloud with Docker, NGINX/TLS, Cloudflare Pages and GitHub Actions CI/CD, plus self-hosted error tracking (GlitchTip) and an auto-recovery watchdog.",
+      "Led security compliance (NIST CSF 2.0 program, security policies, SOC 2 readiness) and vendor security reviews while onboarding enterprise customers such as Denver International Airport and Sodexo.",
+    ],
+  },
+  {
+    title: "Full Stack Developer",
     company_name: "Tata Consultancy Services",
     icon: tcs,
     iconBg: "#383E56",
-    date: "September 2021 -  Present",
+    date: "September 2022 - July 2025",
     points: [
-      // "Developing and maintaining web applications using React.js, Next.js, Express.js and other related technologies.",
-      "Developed and maintained reliable web applications with user-friendly interfaces using ReactJS, Next.js, and Tailwind CSS, collaborating with cross-functional teams to meet project requirements",
-      "Managed databases (MySQL, MongoDB) and developed scalable JavaScript applications using Express.js, ensuring data integrity, security, and maintainability.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      // "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Built and maintained a scalable microfrontend based component library to improve UI consistency and reduce development time by 30%, integrating React.js, Next.js, and Angular.",
+      "Optimized frontend & backend performance with code splitting, lazy loading, caching strategies and database indexing, improving CLS from 1.2 to 0.04 and LCP from 2.9s to 2s.",
+      "Developed RESTful APIs and GraphQL endpoints using Node.js, Express.js, Java Springboot, Hono, and Apollo GraphQL, and designed MongoDB and PostgreSQL schemas with Mongoose and Prisma ORM.",
+      "Set up monitoring with New Relic and AWS CloudWatch, managed CI/CD pipelines, and deployed Docker & Kubernetes workloads on AWS.",
     ],
 },
   {
@@ -154,12 +169,11 @@ const experiences = [
     company_name: "Sun Mobility",
     icon: sun,
     iconBg: "#E6DEDD",
-    date: "March 2021 - August 2021",
+    date: "March 2022 - August 2022",
     points: [
-      "Collaborated with a team to create and maintain web applications, gaining hands-on experience in HTML5, CSS3, and JavaScript.",
-      "Assisted in designing and developing user interfaces with React.JS, creating interactive and responsive web experiences.",
-      "Contributed to web application development and maintenance, improving performance through active participation in codebase enhancements and troubleshooting.",
-      "Gained exposure to frameworks like Bootstrap by helping create visually appealing and user-friendly web interfaces.",
+      "Implemented JWT based authentication, OAuth, and role-based access control (RBAC) for secure user management.",
+      "Improved API response times by optimizing GraphQL queries, caching strategies, and database indexing, reducing latency and improving scalability.",
+      "Wrote and executed unit and integration tests using JUnit, Jest, React Testing Library, and Postman, ensuring 90%+ test coverage.",
     ],
   },
   // {
@@ -205,6 +219,31 @@ const testimonials = [
 ];
 
 const projects = [
+  {
+    name: "FleetX - Robot Fleet SaaS",
+    description:
+      "Enterprise multi-tenant platform for Snowbotix autonomous robots: real-time telemetry over MQTT, mission planning on maps, task automation, Proof-of-Service reports and permission-based RBAC, running in production on Oracle Cloud for enterprise customers.",
+    tags: [
+      {
+        name: "typescript",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "postgresql",
+        color: "green-text-gradient",
+      },
+      {
+        name: "mqtt",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "oci",
+        color: "green-text-gradient",
+      },
+    ],
+    image: snowbotix,
+    source_code_link: "https://github.com/syedahmedullah14",
+  },
   {
     name: "Payment App",
     description:
